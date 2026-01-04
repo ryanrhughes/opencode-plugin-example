@@ -1,0 +1,30 @@
+{
+  "name": "opencode-plugin-test",
+  "version": "1.0.0",
+  "description": "Test plugin demonstrating native bundled commands, skills, agents, and MCP servers",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "test"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "file:../opencode/packages/plugin",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
